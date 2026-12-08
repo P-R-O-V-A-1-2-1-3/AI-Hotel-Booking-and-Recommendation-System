@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-label="No photo yet">
+  <rect width="800" height="600" fill="#E7EFEC"/>
+  <g fill="none" stroke="#112A26" stroke-opacity="0.35" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M300 380V250h200v130"/>
+    <path d="M270 380h260"/>
+    <path d="M300 300h200"/>
+    <path d="M330 250v-30h60v30"/>
+  </g>
+  <text x="400" y="450" text-anchor="middle" font-family="system-ui, sans-serif" font-size="28" fill="#112A26" fill-opacity="0.55">No photos yet</text>
+</svg>
